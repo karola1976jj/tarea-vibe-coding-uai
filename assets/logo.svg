@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">HojaViva</title>
+  <rect width="512" height="512" rx="112" fill="#FAF6EC"/>
+  <!-- maceta -->
+  <path d="M176 330h160l-18 110a20 20 0 0 1-20 17H214a20 20 0 0 1-20-17z" fill="#C8693F"/>
+  <rect x="160" y="306" width="192" height="36" rx="12" fill="#B05A33"/>
+  <!-- tallo -->
+  <path d="M256 306V214" stroke="#2F7D4F" stroke-width="14" stroke-linecap="round"/>
+  <!-- hoja izquierda -->
+  <path d="M252 236c-70 6-118-34-126-106 72-6 122 32 126 106z" fill="#2F7D4F"/>
+  <path d="M248 228c-36-22-62-50-88-80" stroke="#8BC34A" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- hoja derecha -->
+  <path d="M260 206c8-78 64-124 140-118-6 78-60 124-140 118z" fill="#8BC34A"/>
+  <path d="M266 198c34-30 64-58 98-82" stroke="#2F7D4F" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- gota -->
+  <path d="M384 262c0 18-13 30-28 30s-28-12-28-30c0-16 28-48 28-48s28 32 28 48z" fill="#4FA3C7"/>
+</svg>
