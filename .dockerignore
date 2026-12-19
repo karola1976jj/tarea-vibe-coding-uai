@@ -1,0 +1,15 @@
+.git
+.github
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+.venv
+venv
+.env
+*.env
+eval/
+docs/
+assets/
+frontend/
+mobile/
+backend/tests/
