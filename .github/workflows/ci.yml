@@ -12,8 +12,10 @@ jobs:
   lint-y-tests:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0  # gitleaks necesita el historial completo
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -42,7 +44,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: lint-y-tests
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Construir imagen
         run: docker build -t hojaviva-backend:ci .
       - name: Probar /api/health dentro del contenedor
