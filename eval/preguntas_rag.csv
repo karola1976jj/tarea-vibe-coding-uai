@@ -1,0 +1,11 @@
+id,pregunta,respuesta_esperada,guia_esperada,palabras_clave
+1,¿Cómo sé si tengo que regar mi planta tropical?,Cuando los primeros 2 a 3 cm del sustrato estén secos al tacto (prueba del dedo); no regar por calendario fijo.,G02,seco|cm
+2,"Las hojas de mi monstera salen sin agujeros, ¿por qué?",Lo más probable es falta de luz o que la planta aún es joven; acercarla a luz indirecta brillante.,G08,luz
+3,"Veo telarañas muy finas y puntitos amarillos en el envés de las hojas, ¿qué es?","Araña roja; ducharla, subir la humedad y aplicar jabón potásico cada 5 a 7 días por 3 semanas.",G13,araña|jabón
+4,¿Cada cuánto riego una sansevieria en invierno?,Solo con el sustrato completamente seco; una vez al mes o menos en invierno.,G09,seco
+5,"Mi gato mordió una hoja del potus, ¿es peligroso?",Sí: el potus tiene oxalato de calcio y causa babeo e irritación; retirar restos y llamar al veterinario.,G15,veterinario
+6,¿Qué tamaño de maceta uso al trasplantar?,Solo 2 a 5 cm más ancha que la anterior y con agujeros de drenaje.,G06,cm
+7,¿Sirve poner piedras en el fondo de una maceta sin agujeros?,No; las piedras no reemplazan el drenaje y suben la zona saturada hacia las raíces; usar maceta con agujeros o cubremaceta.,G03,drenaje
+8,"Las puntas de mi calathea están marrones y crujientes, ¿qué hago?","Suele ser agua con cloro o sales, o aire seco; usar agua filtrada o reposada y subir la humedad.",G12,agua|humedad
+9,¿Puedo fertilizar en invierno?,No; fertilizar solo de septiembre a marzo en el hemisferio sur y a mitad de dosis.,G05,invierno
+10,"Mi ficus botó muchas hojas verdes después de cambiarlo de lugar, ¿se está muriendo?",Es estrés por el cambio; no hacer más cambios y esperar 2 a 3 semanas.,G11,semanas

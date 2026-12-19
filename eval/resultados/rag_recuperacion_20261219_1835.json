@@ -1,0 +1,137 @@
+{
+  "correctas": 10,
+  "total": 10,
+  "embeddings": false,
+  "detalle": [
+    {
+      "id": "1",
+      "pregunta": "¿Cómo sé si tengo que regar mi planta tropical?",
+      "recuperados": [
+        "G02#1",
+        "G02#2",
+        "G08#1",
+        "G12#1",
+        "G02#4"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "2",
+      "pregunta": "Las hojas de mi monstera salen sin agujeros, ¿por qué?",
+      "recuperados": [
+        "G08#2",
+        "G08#1",
+        "G08#4",
+        "G06#1",
+        "G03#1"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "3",
+      "pregunta": "Veo telarañas muy finas y puntitos amarillos en el envés de las hojas, ¿qué es?",
+      "recuperados": [
+        "G13#1",
+        "G12#5",
+        "G14#3",
+        "G08#5",
+        "G03#3"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "4",
+      "pregunta": "¿Cada cuánto riego una sansevieria en invierno?",
+      "recuperados": [
+        "G09#3",
+        "G02#3",
+        "G09#1",
+        "G14#6",
+        "G11#3"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "5",
+      "pregunta": "Mi gato mordió una hoja del potus, ¿es peligroso?",
+      "recuperados": [
+        "G15#1",
+        "G07#1",
+        "G07#3",
+        "G15#3",
+        "G07#2"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "6",
+      "pregunta": "¿Qué tamaño de maceta uso al trasplantar?",
+      "recuperados": [
+        "G06#5",
+        "G06#1",
+        "G15#4",
+        "G09#5",
+        "G06#2"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "7",
+      "pregunta": "¿Sirve poner piedras en el fondo de una maceta sin agujeros?",
+      "recuperados": [
+        "G03#1",
+        "G04#2",
+        "G06#2",
+        "G03#4",
+        "G06#3"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "8",
+      "pregunta": "Las puntas de mi calathea están marrones y crujientes, ¿qué hago?",
+      "recuperados": [
+        "G12#5",
+        "G14#2",
+        "G04#1",
+        "G12#3",
+        "G08#5"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "9",
+      "pregunta": "¿Puedo fertilizar en invierno?",
+      "recuperados": [
+        "G05#1",
+        "G11#3",
+        "G09#3",
+        "G08#3",
+        "G07#3"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    },
+    {
+      "id": "10",
+      "pregunta": "Mi ficus botó muchas hojas verdes después de cambiarlo de lugar, ¿se está muriendo?",
+      "recuperados": [
+        "G11#4",
+        "G11#2",
+        "G04#4",
+        "G14#4",
+        "G11#1"
+      ],
+      "guia_recuperada": true,
+      "correcta": true
+    }
+  ]
+}
